@@ -1,0 +1,1 @@
+{"description":"Privacy agent that answers eligibility questions with yes/no only — raw private data never leaves the vault.","license":"MIT","main":"src/vault.js","name":"vaultcheck-agent","scripts":{"demo":"node src/demo.js","test":"node test/vault.test.js"},"version":"0.1.0"}
